@@ -3,7 +3,7 @@
   "name": "aevomics-publications",
   "title": "AevOmics Publications",
   "description": "A Git-versioned publication shard with citation metadata, source references, and five licensed PDF copies.",
-  "homepage": "https://github.com/swormald/longevity-public-pdfs",
+  "homepage": "https://github.com/swormald/aevomics-publications",
   "version": "1.0.0",
   "publication_schema_version": 1,
   "resources": [
