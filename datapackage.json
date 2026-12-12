@@ -1,7 +1,7 @@
 {
   "profile": "data-package",
-  "name": "longevity-public-pdfs",
-  "title": "Longevity publication catalog",
+  "name": "aevomics-publications",
+  "title": "AevOmics Publications",
   "description": "A Git-versioned publication shard with citation metadata, source references, and five licensed PDF copies.",
   "homepage": "https://github.com/swormald/longevity-public-pdfs",
   "version": "1.0.0",
