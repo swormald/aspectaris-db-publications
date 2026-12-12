@@ -1,7 +1,7 @@
-# Longevity research PDFs
+# Aspectaris Publications
 
-Five research papers from the longevity bibliography. Each PDF is an unchanged
-copy distributed under the [Creative Commons Attribution 4.0 International
+The Aspectaris longevity publication catalog includes five research PDFs. Each PDF is
+an unchanged copy distributed under the [Creative Commons Attribution 4.0 International
 license](https://creativecommons.org/licenses/by/4.0/). Original copyright and attribution notices are retained.
 Separately credited material may carry its own terms.
 
