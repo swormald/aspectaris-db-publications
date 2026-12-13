@@ -9,17 +9,17 @@
   "resources": [
     {
       "name": "publications",
-      "path": "publications.jsonl",
+      "path": "data/publications.jsonl",
       "format": "jsonl",
       "mediatype": "application/x-ndjson",
       "bytes": 2124370,
       "hash": "sha256:0822ba7d44b5113156925a049c0dff4580fbeec472d62489632575e5e630e9ec",
       "record_count": 1191,
-      "schema": "publication.schema.json"
+      "schema": "schemas/publication.schema.json"
     },
     {
       "name": "publication-schema",
-      "path": "publication.schema.json",
+      "path": "schemas/publication.schema.json",
       "format": "json",
       "mediatype": "application/schema+json",
       "bytes": 2066,
@@ -27,7 +27,7 @@
     },
     {
       "name": "bibliography",
-      "path": "longevity-publications.bib",
+      "path": "data/longevity-publications.bib",
       "format": "bib",
       "mediatype": "application/x-bibtex",
       "bytes": 1025259,
@@ -36,7 +36,7 @@
     },
     {
       "name": "cagan-2022-somatic-mutation-rates-mammal-lifespan",
-      "path": "pdfs/cagan-2022-somatic-mutation-rates-mammal-lifespan.pdf",
+      "path": "data/pdfs/cagan-2022-somatic-mutation-rates-mammal-lifespan.pdf",
       "format": "pdf",
       "mediatype": "application/pdf",
       "bytes": 29350802,
@@ -51,7 +51,7 @@
     },
     {
       "name": "longo-2015-interventions-to-slow-aging-in-humans",
-      "path": "pdfs/longo-2015-interventions-to-slow-aging-in-humans.pdf",
+      "path": "data/pdfs/longo-2015-interventions-to-slow-aging-in-humans.pdf",
       "format": "pdf",
       "mediatype": "application/pdf",
       "bytes": 177751,
@@ -66,7 +66,7 @@
     },
     {
       "name": "mattison-2017-caloric-restriction-rhesus-monkeys",
-      "path": "pdfs/mattison-2017-caloric-restriction-rhesus-monkeys.pdf",
+      "path": "data/pdfs/mattison-2017-caloric-restriction-rhesus-monkeys.pdf",
       "format": "pdf",
       "mediatype": "application/pdf",
       "bytes": 1311086,
@@ -81,7 +81,7 @@
     },
     {
       "name": "onken-driscoll-2010-metformin-c-elegans-healthspan",
-      "path": "pdfs/onken-driscoll-2010-metformin-c-elegans-healthspan.pdf",
+      "path": "data/pdfs/onken-driscoll-2010-metformin-c-elegans-healthspan.pdf",
       "format": "pdf",
       "mediatype": "application/pdf",
       "bytes": 523253,
@@ -96,7 +96,7 @@
     },
     {
       "name": "van-raamsdonk-hekimi-2009-sod-2-c-elegans-lifespan",
-      "path": "pdfs/van-raamsdonk-hekimi-2009-sod-2-c-elegans-lifespan.pdf",
+      "path": "data/pdfs/van-raamsdonk-hekimi-2009-sod-2-c-elegans-lifespan.pdf",
       "format": "pdf",
       "mediatype": "application/pdf",
       "bytes": 736854,
